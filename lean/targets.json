@@ -9,5 +9,34 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261228-025953-E2D3-DifferentSimulationCostsForNoisyQubitMeasurements",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "298cf9e5c41adaaa33d9d29b39ed3309d1f73328e1df63d70933b2f062d736ba",
+      "source": {
+        "revision": "ba5df83fe420fc36bde95af5200b32586115ec12",
+        "path": "README.md",
+        "sha256": "b561694d7e185d62c81fc4ee0274f2e3c972e13d207e0dd910e1da7145167eee",
+        "authors": [
+          "Yujie Zhang",
+          "Eric Chitambar"
+        ],
+        "locator": "Section 3, page 5, Conjecture 1 between Propositions 1 and 2",
+        "prior_credit": "Skrzypczyk, Hoban, Sainz and Linden discuss probabilistic parents. Yujie Zhang and Eric Chitambar posed the finite resource comparison and separated the families for one fixed parent. Martin J. Renner independently obtained the unrestricted threshold. Jiaxuan Zhang joined Yujie Zhang and Eric Chitambar in stating the journal cost conjecture."
+      },
+      "reading": {
+        "en": {
+          "statement": "There exist a visibility $0\\le r\\le 1/2$ and an integer $n\\ge1$ such that a single parent measurement with at most $n$ outcomes can simulate every noisy qubit spin measurement at visibility $r$, but no parent with at most $n$ outcomes can simulate every noisy finite qubit positive operator valued measurement at that same visibility.",
+          "title": "Do general noisy qubit measurements ever need more parent outcomes than spin measurements?",
+          "value": "The question tests whether allowing measurements with more than two outcomes increases the smallest classical record needed by a common simulator."
+        },
+        "zh": {
+          "statement": "存在可见度 $0\\le r\\le 1/2$ 和整数 $n\\ge1$，使得一个至多有 $n$ 个结果的母测量能模拟可见度为 $r$ 的全部含噪量子比特自旋测量，但任何至多有 $n$ 个结果的母测量都无法模拟同一可见度下的全部含噪有限结果量子比特正算子值测量。",
+          "title": "一般含噪量子比特测量是否可能比自旋测量需要更多的母测量结果？",
+          "value": "这个问题考察允许两个以上结果的测量后，共用模拟装置所需的最少经典记录数是否增加。"
+        }
+      }
+    }
+  }
 }
