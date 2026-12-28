@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "298cf9e5c41adaaa33d9d29b39ed3309d1f73328e1df63d70933b2f062d736ba",
-      "source": {
-        "revision": "ba5df83fe420fc36bde95af5200b32586115ec12",
-        "path": "README.md",
-        "sha256": "b561694d7e185d62c81fc4ee0274f2e3c972e13d207e0dd910e1da7145167eee",
-        "authors": [
-          "Yujie Zhang",
-          "Eric Chitambar"
-        ],
-        "locator": "Section 3, page 5, Conjecture 1 between Propositions 1 and 2",
-        "prior_credit": "Skrzypczyk, Hoban, Sainz and Linden discuss probabilistic parents. Yujie Zhang and Eric Chitambar posed the finite resource comparison and separated the families for one fixed parent. Martin J. Renner independently obtained the unrestricted threshold. Jiaxuan Zhang joined Yujie Zhang and Eric Chitambar in stating the journal cost conjecture."
-      },
       "reading": {
         "en": {
           "statement": "There exist a visibility $0\\le r\\le 1/2$ and an integer $n\\ge1$ such that a single parent measurement with at most $n$ outcomes can simulate every noisy qubit spin measurement at visibility $r$, but no parent with at most $n$ outcomes can simulate every noisy finite qubit positive operator valued measurement at that same visibility.",
@@ -36,7 +23,44 @@
           "title": "一般含噪量子比特测量是否可能比自旋测量需要更多的母测量结果？",
           "value": "这个问题考察允许两个以上结果的测量后，共用模拟装置所需的最少经典记录数是否增加。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "At zero visibility a single identity effect works for both families, assigning to each child half its trace. At one half the finite spin budget fails by the radius bound in Theorem 1. The inclusive domain handles both cases directly.",
+        "correspondence": {
+          "conclusion": "A parent is fixed before the child measurement is quantified. All output labels for that child use a single stochastic table with one row per parent outcome. The two parent quantifiers are independent. Negating the second budget predicate excludes every eligible parent.",
+          "correspondence": "A parent with fewer outcomes pads to the stated budget by zero effects and arbitrary probability rows. Deleting zero effects recovers a parent with at most that many outcomes. The spin family is contained in the general family. A cost gap therefore gives a finite spin cost witnessing the formula even if the larger cost is infinite. Conversely a separating budget forces the minimum spin cost below the general cost. The paper restricts the comparison to the common compatibility interval.",
+          "definitions": "Each effect is a complex matrix of order two. Positivity implies Hermiticity and real trace. The real part of the trace therefore recovers the trace in the depolarization formula. For a rank one effect with Pauli coordinates this scales just the vector component as in Appendix G. Spectral refinement and summation of response probabilities handle every other effect by linearity.",
+          "hypotheses": "The first family contains every pair of complementary rank one projections before noise. Hermitian idempotents have eigenvalues zero or one, so unit trace forces rank one. Normalization makes them complements. Conversely every spin direction gives such a pair and every rank one qubit projection is a spin direction. The second family allows every positive finite outcome count.",
+          "reviewer": "site-review-umZBsQRWu3F2kbu2vf3OWa7mEhUnwhP4qvEZlVTMkWc",
+          "scope": "The target tests the full Bloch sphere with stochastic postprocessing. No restriction to a plane, a prescribed parent, rank one parents or a particular number of outcomes is imposed.",
+          "source_statement": "The journal statement compares functions of visibility. The paragraphs surrounding it ask whether Proposition 1 can be strict. The earlier conjecture specifies that the hidden state ensemble is free to vary. A difference means a strict gap at some visibility."
+        },
+        "dependencies": "Mathlib supplies complex matrices, trace, positivity and finite sums. The comparison uses no black box for a minimum or an asymptote. The five effect example and the compatibility radius bounds are not hypotheses.",
+        "domains": "The visibility is real. Both parent and child sizes are positive natural numbers. Responses are nonnegative reals normalized over child labels for each parent label. The input space is a single complex qubit.",
+        "evidence": {
+          "audit_sha256": "a41a86fffea76e9e6c89dfb46da401d77c6ea5b7e43995d2d7b565931ebde152",
+          "owner_pull_request": 1,
+          "proposal_sha256": "73fe796ff24bb12a6b97b98f6e0a8c52684c270b068dcc3f324469cd59ba76ad"
+        },
+        "nonvacuity": "The two coordinate projections form a spin measurement. The four effects obtained by splitting each into two equal halves form a general measurement. Identity postprocessing exactly reproduces any given parent before noise.",
+        "preparer": "site-publication-ba5df83fe420fc36bde95af5200b32586115ec12",
+        "reviewer": "site-review-umZBsQRWu3F2kbu2vf3OWa7mEhUnwhP4qvEZlVTMkWc",
+        "source_sha256": "b561694d7e185d62c81fc4ee0274f2e3c972e13d207e0dd910e1da7145167eee",
+        "target_digest": "298cf9e5c41adaaa33d9d29b39ed3309d1f73328e1df63d70933b2f062d736ba"
+      },
+      "source": {
+        "authors": [
+          "Yujie Zhang",
+          "Eric Chitambar"
+        ],
+        "locator": "Section 3, page 5, Conjecture 1 between Propositions 1 and 2",
+        "path": "README.md",
+        "prior_credit": "Skrzypczyk, Hoban, Sainz and Linden discuss probabilistic parents. Yujie Zhang and Eric Chitambar posed the finite resource comparison and separated the families for one fixed parent. Martin J. Renner independently obtained the unrestricted threshold. Jiaxuan Zhang joined Yujie Zhang and Eric Chitambar in stating the journal cost conjecture.",
+        "revision": "ba5df83fe420fc36bde95af5200b32586115ec12",
+        "sha256": "b561694d7e185d62c81fc4ee0274f2e3c972e13d207e0dd910e1da7145167eee"
+      },
+      "state": "ready",
+      "target_digest": "298cf9e5c41adaaa33d9d29b39ed3309d1f73328e1df63d70933b2f062d736ba"
     }
   }
 }

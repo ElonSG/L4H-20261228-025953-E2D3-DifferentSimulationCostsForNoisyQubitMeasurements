@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At zero visibility the effect becomes a scalar multiple of the identity; the single parent effect equal to the identity suffices for every measurement.",
+      "clause": "noise",
+      "conclusion": "The effect formula agrees with the source noise convention, including normalization of the identity term.",
+      "definitions": "Depolarizing a qubit effect adds the trace divided by two times the identity to the original effect with the stated convex weights.",
+      "dependencies": "Equation 5 supplies stochastic postprocessing. Section 3 supplies the optimized costs. Theorem 1 controls the threshold, and Appendix G isolates the prescribed-parent example.",
+      "hypotheses": "The visibility interval starts at zero and ends at the Werner threshold one half. Higher visibility cannot have a finite spin parent because stochastic additional spin noise would give one at one half.",
+      "nonvacuity": "The singleton identity is a valid parent, works at zero noise visibility, and cannot reproduce a nonscalar spin effect at positive visibility. The positive-visibility budget problem therefore tests substantive feasibility.",
+      "quantifiers": "The same real visibility is used for every effect, parent comparison and measurement family.",
+      "scope_and_credit": "The unrestricted finite hidden state choice is explicit in the 2023 first version and the minimum-cost comparison is Conjecture 1 in the fixed journal edition. Their fixed-parent example is partial evidence.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The one-outcome measurement is the identity effect and is produced by assigning conditional probability one to its sole outcome.",
+      "clause": "all",
+      "conclusion": "The target covers general finite qubit measurements of all finite arities, including two and three outcomes.",
+      "definitions": "Finite effects are positive semidefinite complex two by two matrices whose pointwise sum is the identity.",
+      "dependencies": "Equation 5 supplies stochastic postprocessing. Section 3 supplies the optimized costs. Theorem 1 controls the threshold, and Appendix G isolates the prescribed-parent example.",
+      "hypotheses": "The sum-to-identity condition accounts for completeness of the outcomes, and the positive outcome count excludes only the empty family.",
+      "nonvacuity": "The singleton identity is a valid parent, works at zero noise visibility, and cannot reproduce a nonscalar spin effect at positive visibility. The positive-visibility budget problem therefore tests substantive feasibility.",
+      "quantifiers": "For every positive finite outcome count and every valid measurement of that count, the same candidate parent must work.",
+      "scope_and_credit": "The unrestricted finite hidden state choice is explicit in the 2023 first version and the minimum-cost comparison is Conjecture 1 in the fixed journal edition. Their fixed-parent example is partial evidence.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Projectors onto each of the two computational basis vectors provide a valid spin pair, and arbitrary unitary conjugates are included.",
+      "clause": "spin",
+      "conclusion": "The encoded family is exactly the noisy spin family in the source, since the same noise map is applied after testing sharpness.",
+      "definitions": "A positive semidefinite idempotent is an orthogonal projection, and unit trace in dimension two fixes its rank at one.",
+      "dependencies": "Equation 5 supplies stochastic postprocessing. Section 3 supplies the optimized costs. Theorem 1 controls the threshold, and Appendix G isolates the prescribed-parent example.",
+      "hypotheses": "The two effects sum to the identity, so a rank-one first effect determines its complementary rank-one effect.",
+      "nonvacuity": "The singleton identity is a valid parent, works at zero noise visibility, and cannot reproduce a nonscalar spin effect at positive visibility. The positive-visibility budget problem therefore tests substantive feasibility.",
+      "quantifiers": "The parent is chosen before the universal quantifier over binary spin measurements in every basis.",
+      "scope_and_credit": "The unrestricted finite hidden state choice is explicit in the 2023 first version and the minimum-cost comparison is Conjecture 1 in the fixed journal edition. Their fixed-parent example is partial evidence.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The deterministic response for a one-outcome requested measurement reconstructs the identity from any valid parent.",
+      "clause": "simulation",
+      "conclusion": "The reconstruction is the stochastic postprocessing in the fixed source after replacing each requested effect with its noisy version.",
+      "definitions": "The conditional coefficients sum to one over requested outcomes for every parent outcome, and reconstruct each noisy effect by a finite sum.",
+      "dependencies": "Equation 5 supplies stochastic postprocessing. Section 3 supplies the optimized costs. Theorem 1 controls the threshold, and Appendix G isolates the prescribed-parent example.",
+      "hypotheses": "Parent effects are allowed to be zero. This pads a parent using fewer outcomes to the requested bound by any normalized response on each zero effect.",
+      "nonvacuity": "The singleton identity is a valid parent, works at zero noise visibility, and cannot reproduce a nonscalar spin effect at positive visibility. The positive-visibility budget problem therefore tests substantive feasibility.",
+      "quantifiers": "A distinct nonnegative conditional probability matrix may be chosen for each measurement, while the parent remains common.",
+      "scope_and_credit": "The unrestricted finite hidden state choice is explicit in the 2023 first version and the minimum-cost comparison is Conjecture 1 in the fixed journal edition. Their fixed-parent example is partial evidence.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At zero the two costs equal one. At one half Theorem 1 excludes every finite spin budget. Neither endpoint supplies a spurious witness.",
+      "clause": "gap",
+      "conclusion": "The two optimized minimum costs are different precisely when the same visibility permits a spin budget that fails for the general family.",
+      "definitions": "The negated general-measurement budget quantifies over any parent, including parents different from the spin parent.",
+      "dependencies": "Equation 5 supplies stochastic postprocessing. Section 3 supplies the optimized costs. Theorem 1 controls the threshold, and Appendix G isolates the prescribed-parent example.",
+      "hypotheses": "All spin measurements are qubit POVMs. With infinite cost allowed, a strict gap exists exactly when the spin cost is finite and some integer budget accommodates only that family.",
+      "nonvacuity": "The singleton identity is a valid parent, works at zero noise visibility, and cannot reproduce a nonscalar spin effect at positive visibility. The positive-visibility budget problem therefore tests substantive feasibility.",
+      "quantifiers": "There exist a visibility and a finite positive outcome budget for spin measurements, with a universal exclusion of all general-measurement parents at that budget.",
+      "scope_and_credit": "The unrestricted finite hidden state choice is explicit in the 2023 first version and the minimum-cost comparison is Conjecture 1 in the fixed journal edition. Their fixed-parent example is partial evidence.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "73fe796ff24bb12a6b97b98f6e0a8c52684c270b068dcc3f324469cd59ba76ad",
+  "repository": "lean4human/L4H-20261228-025953-E2D3-DifferentSimulationCostsForNoisyQubitMeasurements",
+  "reviewer_operation": "site-review-umZBsQRWu3F2kbu2vf3OWa7mEhUnwhP4qvEZlVTMkWc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The selected conjecture is quoted at its location between the two propositions. The English and Chinese statements quantify over the same families and separate the choices of optimal parent. The noise formula uses the trace of the sharp effect and its scalar identity part. Positivity, idempotence and trace one give rank-one orthogonal projections. A parent with fewer than the stated number of outcomes can be padded by zero effects without changing a measurement. When one finite parent has the spin property and every general parent at the same budget fails, the least costs differ. Conversely a strict cost difference yields the finite spin budget. The source threshold precludes a finite spin parent at one half and above. The prescribed-parent linear witness in Appendix G does not minimize over all other parents. The frozen Lean target passed strict elaboration and independent checking.",
+  "source_digest": "b561694d7e185d62c81fc4ee0274f2e3c972e13d207e0dd910e1da7145167eee",
+  "target_id": "proposition"
+}
